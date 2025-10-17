@@ -1,33 +1,12 @@
-
-  
-
 # Date Selection tool for Aiogram Telegram Bots
-
-  
-
-  
 
 ## Description
 
-  
-
-A simple inline calendar, date selection tool for [aiogram](https://github.com/aiogram/aiogram) telegram bots written in Python.
-
-  
-
 Offers two types of date pickers:
-
-  
 
 Navigation calendar - user can either select a date or move to the next or previous month/year by clicking a singe button.
 
-  
-
 Dialog calendar - user selects year on first stage, month on next stage, day on last stage.
-
-  
-
-  
 
 **From version 0.2 supports aiogram 3, use version 0.1.1 with aiogram 2.**
 **From version 0.6 supports aiogram 3.7, use version 0.5 with aiogram <3.7 **
@@ -93,15 +72,3 @@ Depending on what button of calendar user will press callback is precessed using
 selected, date = await SimpleCalendar(locale=await get_user_locale(callback_query.from_user)).process_selection(callback_query, callback_data)
 
 Here locale is specified from `callback_query.from_user`
-
-  
-
-  
-
-## Gif demo:
-
-  
-
-  
-
-![aiogram_calendar](https://j.gifs.com/nRQlqW.gif)
